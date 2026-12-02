@@ -65,3 +65,18 @@ Sample patient, doctor, and appointment records are stored in the `data` folder.
 
 ## Author
 CodeNova Java Internship – Batch 02
+---
+
+## Project Screenshots
+
+### 1. Patient Registration
+![Patient Registration](screenshots/01_Add_Patient.png)
+
+### 2. Doctor Appointment
+![Doctor Appointment](screenshots/02_Doctor_Appointment.png)
+
+### 3. Appointment Rescheduling and Cancellation
+![Appointment Rescheduling](screenshots/03_Reschedule_Cancel.png)
+
+### 4. Data Persistence After Restart
+![Data Persistence](screenshots/04_Data_Persistence.png)
